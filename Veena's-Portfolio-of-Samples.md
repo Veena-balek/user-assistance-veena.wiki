@@ -19,8 +19,7 @@ You can use GitHub Wiki to create documentation for every GitHub repository.  Us
 You must import the image to your repository:
 1. In your repository, navigate to the **Code** tab.
 2. Click **uploading an existing file**. 
-   
-   
+
 3. Drag or upload your image. 
 4. You can optionally provide a short image description. 
 5. Click **Commit Changes**.
@@ -41,17 +40,14 @@ Which appears as:
 
 ![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table2.PNG)
 
-
-
 ## Creating a Table of Contents (TOC)
 There is no predefined option to create TOC. Use the following sample format to create TOC:
 
+![A sample TOC format](https://github.com/Veena-balek/user-assistance-veena/blob/main/TOC_format.PNG)
 
+Which appears as:
 
-[Insert your topic](#Insert-your-topic)
-
-
-
+![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/TOC_format_2.PNG)
 
 ## Further reading
 
