@@ -3,7 +3,8 @@
 Table of Contents
 1. [About GitHub Wiki](#About-GitHub-Wiki)
 2. [Inserting an image from the GitHub repository](#Inserting-an-image-from-the-GitHub-repository)
-
+3. [Creating a table](Creating-a-table)
+4. [Creating Table of Contents (TOC)](Creating-Table-of-Contents-(TOC))
 
 ## About GitHub Wiki
 
@@ -20,6 +21,8 @@ You must import the image to your repository:
 1. In your repository, navigate to the **Code** tab.
 2. Click **uploading an existing file**. 
 
+![Uploading an existing image](https://github.com/Veena-balek/user-assistance-veena/blob/main/Uploading_an_Image_Step1.png)
+
 3. Drag or upload your image. 
 4. You can optionally provide a short image description. 
 5. Click **Commit Changes**.
@@ -30,7 +33,6 @@ You must import the image to your repository:
 2. In the **Insert Image** dialog, paste the image URL and enter a brief description. 
 3. Click **Ok**.
 
-
 ## Creating a table
 There is no predefined option to insert a table. Use the following sample format to create a table:
 
@@ -40,7 +42,7 @@ Which appears as:
 
 ![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table2.PNG)
 
-## Creating a Table of Contents (TOC)
+## Creating Table of Contents (TOC)
 There is no predefined option to create TOC. Use the following sample format to create TOC:
 
 ![A sample TOC format](https://github.com/Veena-balek/user-assistance-veena/blob/main/TOC_format.PNG)
