@@ -39,26 +39,23 @@ There is no predefined option to insert a table. Use the following sample format
 
 Which appears as:
 
+![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table2.PNG)
 
 
 
 ## Creating a Table of Contents (TOC)
 There is no predefined option to create TOC. Use the following sample format to create TOC:
 
-For example: [About GitHub Wiki](#About-GitHub-Wiki)
+
+
+[Insert your topic](#Insert-your-topic)
+
+
+
 
 ## Further reading
 
-Here is a sample table.
 
-
-
-
-
-| Column 1 | Column 2 | Column 3 | 
---- | --- | ---
-| Text 1 | Text 2 | Text 3 |
-| Text 4 | Text 5 | Text 6 |
 
 
 
