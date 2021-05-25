@@ -34,10 +34,12 @@ You must import the image to your repository:
 
 ## Creating a table
 There is no predefined option to insert a table. Use the following sample format to create a table:
-(insert table format image)
 
-Where
-(insert table image)
+![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table1.PNG)
+
+Which appears as:
+
+
 
 
 ## Creating a Table of Contents (TOC)
