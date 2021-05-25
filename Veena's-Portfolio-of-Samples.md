@@ -1,13 +1,15 @@
 # Getting started with GitHub Wiki
 
 Table of Contents
+1. [About GitHub Wiki](#About-GitHub-Wiki)
+2. [Inserting an image from the GitHub repository](#Inserting-an-image-from-the-GitHub-repository)
+
 
 ## About GitHub Wiki
 
-You can use GitHub Wiki to create documentation for every GitHub repository. 
+You can use GitHub Wiki to create documentation for every GitHub repository.  Use the **Write** tab to get started and the **Preview** tab to see how your documentation appears.
 
-## Formatting text
-
+**Note:** This document is meant for the Markdown language. Ensure that your **Edit Mode** is set to **Markdown**.
 
 ## Inserting an image from the GitHub repository
 
@@ -22,7 +24,7 @@ You must import the image to your repository:
 3. Drag or upload your image. 
 4. You can optionally provide a short image description. 
 5. Click **Commit Changes**.
-6. Copy the image URL.
+6. Once the image is uploaded, right-click to copy the image URL.
 
 ### To insert an image
 1. In your **Wiki** tab, click the image icon.
@@ -31,20 +33,31 @@ You must import the image to your repository:
 
 
 ## Creating a table
-There is no predefined option to insert a table. Use the following sample format to insert a table:
+There is no predefined option to insert a table. Use the following sample format to create a table:
 (insert table format image)
 
 Where
 (insert table image)
 
-## Inserting a link
+
 ## Creating a Table of Contents (TOC)
+There is no predefined option to create TOC. Use the following sample format to create TOC:
+
+For example: [About GitHub Wiki](#About-GitHub-Wiki)
+
 ## Further reading
 
 Here is a sample table.
+
+
+
+
+
 | Column 1 | Column 2 | Column 3 | 
 --- | --- | ---
 | Text 1 | Text 2 | Text 3 |
 | Text 4 | Text 5 | Text 6 |
 
-![This is a sample image.](https://github.com/Veena-balek/user-assistance-veena/blob/main/IMG-20180709-WA0065.jpg)
+
+
+
