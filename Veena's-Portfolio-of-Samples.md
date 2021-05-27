@@ -8,9 +8,9 @@ Table of Contents
 
 ## About GitHub Wiki
 
-You can use GitHub Wiki to create documentation for every GitHub repository.  Use the **Write** tab to get started and the **Preview** tab to see how your documentation appears.
+You can use GitHub Wiki to host documentation for every GitHub repository.  Use the **Write** tab to get started and the **Preview** tab to see how your documentation appears.
 
-**Note:** This document is meant for the Markdown language. Ensure that your **Edit Mode** is set to **Markdown**.
+**Note:** This document uses the Markdown language. Ensure that your **Edit Mode** is set to **Markdown**.
 
 ## Inserting an image from the GitHub repository
 
@@ -21,7 +21,7 @@ You must import the image to your repository:
 1. In your repository, navigate to the **Code** tab.
 2. Click **uploading an existing file**. 
 
-![Uploading an existing image](https://github.com/Veena-balek/user-assistance-veena/blob/main/Uploading_an_Image_Step1.png)
+![Uploading an existing image](https://github.com/Veena-balek/user-assistance-veena/blob/main/Uploading_an_existing_file.png)
 
 3. Drag or upload your image. 
 4. You can optionally provide a short image description. 
@@ -36,14 +36,14 @@ You must import the image to your repository:
 ## Creating a table
 There is no predefined option to insert a table. Use the following sample format to create a table:
 
-![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table1.PNG)
+![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table_Format_1.png)
 
 Which appears as:
 
-![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table2.PNG)
+![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table_Format_example.png)
 
 ## Creating Table of Contents (TOC)
-There is no predefined option to create TOC. Use the following sample format to create TOC:
+There is no predefined option to create a TOC. Use the following sample format to create a TOC for your topics:
 
 ![A sample TOC format](https://github.com/Veena-balek/user-assistance-veena/blob/main/TOC_format.PNG)
 
