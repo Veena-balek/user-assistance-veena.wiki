@@ -4,7 +4,8 @@ Table of Contents
 1. [About GitHub Wiki](#About-GitHub-Wiki)
 2. [Inserting an image from the GitHub repository](#Inserting-an-image-from-the-GitHub-repository)
 3. [Creating a table](#Creating-a-table)
-4. [Creating Table of Contents (TOC)](#Creating-Table-of-Contents-(TOC))
+4. [Creating Table of Contents](#Creating-Table-of-Contents)
+5. [Further reading](#Further-reading)
 
 ## About GitHub Wiki
 
@@ -15,18 +16,19 @@ You can use GitHub Wiki to host documentation for every GitHub repository.  Use 
 ## Inserting an image from the GitHub repository
 
 ### Prerequisites
-**Note:** Perform the following steps if you are uploading an image to the repository for the first time.
 
 You must import the image to your repository:
 1. In your repository, navigate to the **Code** tab.
-2. Click **uploading an existing file**. 
+2. Click **uploading an existing file**. This option is displayed if no files have been uploaded previously. 
 
-![Uploading an existing image](https://github.com/Veena-balek/user-assistance-veena/blob/main/Uploading_an_existing_file.png)
+![The figure displays the uploading an existing image option.](https://github.com/Veena-balek/user-assistance-veena/blob/main/Uploading_an_existing_file.png)
+
+**Tip:** Use the **Upload Files** option if your repository already has files uploaded previously.
 
 3. Drag or upload your image. 
 4. You can optionally provide a short image description. 
 5. Click **Commit Changes**.
-6. Once the image is uploaded, right-click to copy the image URL.
+6. Once the image is uploaded, right-click and copy the image URL.
 
 ### To insert an image
 1. In your **Wiki** tab, click the image icon.
@@ -36,14 +38,14 @@ You must import the image to your repository:
 ## Creating a table
 There is no predefined option to insert a table. Use the following sample format to create a table:
 
-![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table_Format_1.png)
+![The figure displays a sample table format.](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table_Format_1.png)
 
 Which appears as:
 
-![A sample table format](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table_Format_example.png)
+![The figure displays a sample table format.](https://github.com/Veena-balek/user-assistance-veena/blob/main/Table_Format_example.png)
 
-## Creating Table of Contents (TOC)
-There is no predefined option to create a TOC. Use the following sample format to create a TOC for your topics:
+## Creating Table of Contents
+There is no predefined option to create a Table of Contents (TOC). Use the following sample format to create a linked TOC for your topics:
 
 ![A sample TOC format](https://github.com/Veena-balek/user-assistance-veena/blob/main/TOC_format.PNG)
 
