@@ -3,8 +3,8 @@
 Table of Contents
 1. [About GitHub Wiki](#About-GitHub-Wiki)
 2. [Inserting an image from the GitHub repository](#Inserting-an-image-from-the-GitHub-repository)
-3. [Creating a table](Creating-a-table)
-4. [Creating Table of Contents (TOC)](Creating-Table-of-Contents-(TOC))
+3. [Creating a table](#Creating-a-table)
+4. [Creating Table of Contents (TOC)](#Creating-Table-of-Contents-(TOC))
 
 ## About GitHub Wiki
 
@@ -53,7 +53,7 @@ Which appears as:
 
 ## Further reading
 
-
+For more information, you can refer to the [GitHub Documentation](https://docs.github.com/en/github/getting-started-with-github/quickstart/github-glossary#github-wiki).
 
 
 
